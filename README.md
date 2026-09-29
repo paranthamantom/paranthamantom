@@ -1,16 +1,17 @@
-## Hi there 👋
+# Paranthaman D
 
-<!--
-**paranthamantom/paranthamantom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ECE Student | C · C++ · Python**
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an ECE student with skills in C, C++, and Python. This profile brings together my programming work and projects.
+
+## Technical Skills
+
+- C
+- C++
+- Python
+
+## Project
+
+- [Personal-to-do](https://github.com/paranthamantom/Personal-to-do)
